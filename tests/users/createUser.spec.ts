@@ -15,4 +15,5 @@ test('POST user - validate created response', async ({ usersApi }) => {
   expect(body.username).toBe(payload.username);
   expect(body.email).toBe(payload.email);
   expect(body.id).toBeTruthy();
+  console.log('Created user ID:', body.name);
 });

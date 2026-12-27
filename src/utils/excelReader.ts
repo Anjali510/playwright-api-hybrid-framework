@@ -1,3 +1,4 @@
+// @ts-ignore -- xlsx is supplied by the project runtime.
 import * as XLSX from 'xlsx';
 import path from 'path';
 
@@ -20,8 +21,8 @@ export function readUserTestData(fileName = 'api-test-data.xlsx'): UserTestData[
   const rows = XLSX.utils.sheet_to_json<Record<string, unknown>>(sheet, { defval: '' });
 
   return rows
-    .filter(row => String(row.Enabled).toLowerCase() === 'true')
-    .map(row => ({
+    .filter((row: Record<string, unknown>) => String(row.Enabled).toLowerCase() === 'true')
+    .map((row: Record<string, unknown>) => ({
       testCase: String(row.TestCase),
       userId: Number(row.UserId),
       expectedStatus: Number(row.ExpectedStatus),
