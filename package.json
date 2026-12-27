@@ -1,0 +1,21 @@
+{
+  "name": "playwright-api-hybrid-framework",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API automation framework using Playwright, TypeScript, service-object design and Excel-driven test data",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:chromium": "playwright test --project=chromium",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "dependencies": {
+    "xlsx": "^0.18.5"
+  }
+}
